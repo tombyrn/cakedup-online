@@ -1,10 +1,3 @@
-_________     _____   ____  __.___________________     ____ _____________  
-\_   ___ \   /  _  \ |    |/ _|\_   _____/\______ \   |    |   \______   \ 
-/    \  \/  /  /_\  \|      <   |    __)_  |    |  \  |    |   /|     ___/ 
-\     \____/    |    \    |  \  |        \ |    `   \ |    |  / |    |     
- \______  /\____|__  /____|__ \/_______  //_______  / |______/  |____|     
-        \/         \/        \/        \/         \/                       
-
 Repository for cakedupcafe.com
 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
