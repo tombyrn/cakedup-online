@@ -53,6 +53,7 @@ export default function PhotosMenu() {
                 <MenuItem><Link href="/photos/religious" className="font-sans text-gray-400">Religious</Link></MenuItem>
                 <MenuItem><Link href="/photos/shower" className="font-sans text-gray-400">Baby Shower</Link></MenuItem>
                 <MenuItem><Link href="/photos/wedding" className="font-sans text-gray-400">Wedding/Engagement</Link></MenuItem>
+                <MenuItem><Link href="/platters" className="font-sans text-gray-400">Platters</Link></MenuItem>
             </Menu>        
         </>
     )

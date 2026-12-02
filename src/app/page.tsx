@@ -102,7 +102,7 @@ export default function Home() {
               </div>
 
               <Link
-                href={LCAM_INTERNET_ADDRESS}
+                href='/custom-cakes'
                 className="cool-button cool-button--pink w-full text-center mt-auto"
               >
                 Browse Our Collection
